@@ -1,0 +1,13 @@
+{
+  "name": "shopify.freloostore",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "shopify theme dev --store freloostore",
+    "push": "shopify theme push --store freloostore",
+    "pull": "shopify theme pull --store freloostore"
+  },
+  "repository": "https://github.com/Lucas0019/shopify.freloostore.git",
+  "author": "Lucas Xavier <lxavier.00@outlook.com>",
+  "license": "MIT"
+}
